@@ -1,4 +1,5 @@
-
+const APiUrl = 'https://chat-boat-ai.onrender.com/'
+const localApiUrl = 'http://localhost:3000/'
 const input = document.getElementById("input")
 input.addEventListener('keyup', handleListner)
 const resource_btn = document.getElementById("resource_btn")
@@ -62,7 +63,7 @@ async function generate(chat) {
 async function callServer(inputText) {
 
     try {
-        let response = await fetch('https://chat-boat-ai.onrender.com/chat', {
+        let response = await fetch(`${APiUrl}chat`, {
             method: "POST",
             headers: {
                 'content-type': 'application/json'
